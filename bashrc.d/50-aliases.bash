@@ -74,3 +74,13 @@ ongrok() {
     echo "ngrok http $port"
     ngrok http "$port"
 }
+
+# Cloudflare quick tunnel (no account; new trycloudflare.com URL each run)
+# Usage: cloud        # read port from ./docker-compose.yml
+#        cloud 9000   # explicit port
+cloud() {
+    local port=${1:-$(_odoo_port)}
+    [ -n "$port" ] || return 1
+    echo "cloudflared -> localhost:$port"
+    cloudflared tunnel --url "http://localhost:$port"
+}
