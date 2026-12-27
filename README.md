@@ -113,6 +113,7 @@ System-wide keyboard remapping via keyd daemon.
 - `-` - En-dash (–)
 - `Shift+-` - Em-dash (—)
 - `n` - ñ, `e` - é, `i` - í
+- `p` - Print Screen
 
 **Esperanto characters** (same layer, `Shift` for uppercase):
 - `c` - ĉ, `g` - ĝ, `h` - ĥ, `j` - ĵ, `s` - ŝ, `u` - ŭ
