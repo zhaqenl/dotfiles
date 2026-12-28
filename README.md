@@ -165,6 +165,16 @@ ln -s $(pwd)/Autostart/alacritty.desktop ~/.config/autostart/alacritty.desktop
 ln -s $(pwd)/Autostart/pavucontrol.desktop ~/.config/autostart/pavucontrol.desktop
 ```
 
+**tmux service (SSH agent):**
+
+tmux-continuum generates `tmux.service`, which starts before the keyring sets `SSH_AUTH_SOCK`. This override points panes at the GNOME keyring so SSH keys unlock automatically. It takes effect the next time tmux starts.
+
+```bash
+mkdir -p ~/.config/systemd/user/tmux.service.d
+ln -s $(pwd)/systemd/tmux.service.d/ssh-agent.conf ~/.config/systemd/user/tmux.service.d/ssh-agent.conf
+systemctl --user daemon-reload
+```
+
 **Emacs daemon:**
 
 Uses the unit Emacs ships at `/usr/lib/systemd/user/emacs.service`; no unit file lives in this repo.
