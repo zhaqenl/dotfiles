@@ -102,7 +102,7 @@ keyd Keyboard Remapping
 System-wide keyboard remapping via keyd daemon.
 
 **Tmux window switching** (either Alt key, held):
-- `Alt+1` through `Alt+9` - Switch to tmux window 1-9
+- `Alt+1` through `Alt+8` - Switch to tmux window 1-8, `Alt+9` to the last window (bound in `.tmux.conf`; keyd passes them through, so Firefox tabs use them too)
 - `Alt+s` - Open tmux session switcher
 
 **Typographic characters** (Meta/Compose key layer):
