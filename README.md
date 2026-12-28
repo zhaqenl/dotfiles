@@ -114,6 +114,7 @@ System-wide keyboard remapping via keyd daemon.
 - `Shift+-` - Em-dash (—)
 - `n` - ñ, `e` - é, `i` - í
 - `p` - Print Screen
+- `l` - Lock screen
 
 **Esperanto characters** (same layer, `Shift` for uppercase):
 - `c` - ĉ, `g` - ĝ, `h` - ĥ, `j` - ĵ, `s` - ŝ, `u` - ŭ
