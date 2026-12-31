@@ -104,6 +104,7 @@ System-wide keyboard remapping via keyd daemon.
 **Tmux window switching** (either Alt key, held):
 - `Alt+1` through `Alt+8` - Switch to tmux window 1-8, `Alt+9` to the last window (bound in `.tmux.conf`; keyd passes them through, so Firefox tabs use them too)
 - `Alt+s` - Open tmux session switcher
+- `Alt+Esc` - Sends `Alt+F4`, closing the window (the AU75's F4 key sends Esc)
 
 **Typographic characters** (Meta/Compose key layer):
 - `` ` `` - Left single quote (‘)
